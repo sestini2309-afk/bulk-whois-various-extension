@@ -1,0 +1,6 @@
+{
+  "name": "Meridiana WHOIS",
+  "description": "Portale partner per verifiche domini ibride RDAP e WHOIS Debian con gestione anti-ban, monitor live, modifica risultati pre-export Excel e report strategici AI compatibili OmniRoute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
